@@ -4,8 +4,8 @@
 
 | 文件 | 核心内容 | 何时加载 |
 | --- | --- | --- |
-| [evidence-and-regulatory.md](evidence-and-regulatory.md) | 疗效/安全性/获益风险/亚组/探索性口径、“显著”严格管控、研究设计（RCT/单臂/非劣效/期中分析/RWE/MAIC/早期/围手术期）、FDA/CDE/指南口径、注册状态与合规红线、中英文骨架模板、排版与符号规范 | 涉及临床数据、统计量、研究设计、竞品证据格局、监管或指南内容时必读 |
-| [chinese-style-rules.md](chinese-style-rules.md) | 三模式分流规则（直接生成 / AI 初稿润色 / 人工草稿润色）、宏观防 AI 结构规则、AI 初稿越界核查、Edit Depth、Roughness By Context、六条硬规则、模式库 1–12（含过度压缩与 AI 自造词/翻译腔）、误分类护栏、交付前检查 | 所有中文任务必读 |
+| [evidence-and-regulatory.md](evidence-and-regulatory.md) | 疗效/安全性/获益风险/亚组/探索性口径、**分寸词梯队与 PPT 标题/页尾三层分工**、“显著”严格管控、研究设计（RCT/单臂/非劣效/期中分析/RWE/MAIC/早期/围手术期）、**四类观点精度与缺项三分法**、FDA/CDE/指南口径、注册状态与合规红线、中英文骨架模板、排版与符号规范 | 涉及临床数据、统计量、研究设计、竞品证据格局、PPT 标题/页尾、监管或指南内容时必读 |
+| [chinese-style-rules.md](chinese-style-rules.md) | 三模式分流规则（直接生成 / AI 初稿润色 / 人工草稿润色）、**反防御性表达**、宏观防 AI 结构规则、AI 初稿越界核查、Edit Depth、Roughness By Context、六条硬规则、模式库 1–12（含过度压缩与 AI 自造词/翻译腔）、误分类护栏、**三选一与外部润色复核四分法**、交付前检查 | 所有中文任务必读 |
 | [lexicon-jargon.md](lexicon-jargon.md) | 禁用公式速查表（对应模式 1–12）、5 大类竞争口吻与行话替换表、AI 自造词/双字硬缩略/英文直译腔对照表、通用缩写白名单、合法术语防误伤白名单 | 起草终检与润色逐句排查时必读 |
 | [examples.md](examples.md) | 正反改写示例（带已知背景说明，防止编造）、No-Rewrite 示例、直接生成示例、AI 初稿润色示例、完整流水线示例 | 拿不准修改幅度、边界或需要对照示范时按需加载 |
 
